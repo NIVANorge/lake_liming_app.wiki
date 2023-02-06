@@ -15,7 +15,7 @@ The main deliverables are:
 
 ## Development tasks
 
-The main development tasks and an approximate timeline are summarised below. For more details, see the task descriptions here.
+The main development tasks and an approximate timeline are summarised below. For more details, see the task descriptions [here](https://github.com/NIVANorge/lake_liming_app/wiki/Development-tasks).
 
 | **Task** |                    **Description**                   | **2023** |         |         |         |         |         |
 |:--------:|:----------------------------------------------------:|:--------:|:-------:|:-------:|:-------:|:-------:|:-------:|
